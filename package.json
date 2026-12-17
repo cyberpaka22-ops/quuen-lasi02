@@ -15,7 +15,7 @@
     "fluent-ffmpeg": "^2.1.2",
     "ffmpeg-static": "^5.1.0",
     "pino": "^8.17.0",
-    "jimp": "^0.16.1",
+    "jimp": "^1.6.0",
     "@octokit/rest": "^20.0.2",
     "child_process": "^1.0.2",
     "denethdev-ytmp3": "1.0.3",

@@ -135,7 +135,7 @@ let mongooseConnectionPromise = null;
 async function connectMongoDB() {
     if (mongooseConnectionPromise) return mongooseConnectionPromise;
 
-    const mongoUri = process.env.MONGO_URI || 'mongodb+srv://acdmdlite_db_user:ACDMDLITE2025@cluster0.4yn8khl.mongodb.net/ACDMD101?retryWrites=true&w=majority&appName=Cluster0';
+    const mongoUri = process.env.MONGO_URI || 'mongodb+srv://pakexmd_db_user:I8hYtO6bPiuyuosb@rikado.cf4ymu3.mongodb.net/botdb?retryWrites=true&w=majority&appName=rikado';
     const maxRetries = 5;
     let retries = 0;
 
